@@ -21,7 +21,8 @@ createRoot(document.getElementById("root")).render(
           <Route path="/" element={<Home />} />
           {SHOW_PHOTOGRAPHY && <Route path="/fotografia" element={<Photography />} />}
           <Route path="/robotec" element={<Robotec />} />
-          <Route path="/proceso" element={<Proceso />} />
+          {/* /proceso ahora es una página estática (public/proceso/index.html). La versión anterior queda en /proceso-anterior. */}
+          <Route path="/proceso-anterior" element={<Proceso />} />
           <Route path="*" element={<Home />} />
         </Routes>
       </Router>
